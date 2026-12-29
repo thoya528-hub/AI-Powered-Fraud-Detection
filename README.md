@@ -205,3 +205,9 @@ AI/ML and Machine Learning Project
 The SHAP analysis helps explain which features contribute most to fraud predictions.
 
 ![SHAP Feature Importance](reports/shap_feature_importance.png)
+
+### Random Forest Confusion Matrix
+
+The confusion matrix shows the model's classification performance on the test dataset.
+
+![Random Forest Confusion Matrix](reports/confusion_matrix.png)
