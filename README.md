@@ -197,3 +197,11 @@ Visit:
 Thoyajakshi R
 
 AI/ML and Machine Learning Project
+
+## Results and Visualisations
+
+### SHAP Feature Importance
+
+The SHAP analysis helps explain which features contribute most to fraud predictions.
+
+![SHAP Feature Importance](reports/shap_feature_importance.png)
