@@ -211,3 +211,13 @@ The SHAP analysis helps explain which features contribute most to fraud predicti
 The confusion matrix shows the model's classification performance on the test dataset.
 
 ![Random Forest Confusion Matrix](reports/confusion_matrix.png)
+
+### FastAPI Prediction Results
+
+**Fraudulent Transaction Prediction**
+
+![Fraud Prediction](reports/api_screenshot/fraud_prediction.png)
+
+**Genuine Transaction Prediction**
+
+![Genuine Prediction](reports/api_screenshot/genuine_prediction.png)
